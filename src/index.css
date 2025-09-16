@@ -1,0 +1,89 @@
+* {
+    border: 0;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    background-color: black;
+}
+
+.navbar {
+    padding: 10px 20px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar h1 {
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.signup-container, .profile-container {
+    width: 90vw;
+    margin: 100px auto;
+    padding: 20px;
+    background: black;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.signup-heading {
+    margin-bottom: 20px;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.signup-form button {
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+
+}
+
+.signup-form input {
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    background: black;
+    color: white;
+    border-bottom: 1px solid white;
+}
+
+.signup-notifications {
+    margin-top: 20px;
+}
+
+
+.profile-heading {
+    margin-bottom: 20px;
+}
+
+.profile-details {
+    line-height: 1.6;   
+}
+
+.profile-button {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
